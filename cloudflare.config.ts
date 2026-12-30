@@ -1,0 +1,8 @@
+export default {
+  name: 'kodakey',
+  compatibility_date: '2026-12-01',
+  assets: {
+    directory: './dist',
+    not_found_handling: 'single-page-application',
+  },
+}
